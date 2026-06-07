@@ -15,6 +15,13 @@
 // (e.g. TAPPING_TERM is pinned to 200 there because Auto Shift depends on it).
 // ===========================================================================
 
+// --- Split handedness ------------------------------------------------------
+// Mainline QMK's skeletyl/promicro target sets no handedness, so it defaults to
+// MASTER_LEFT (USB half = left). The BastardKB convention (and the old frozen
+// build) is MASTER_RIGHT: plug the USB cable into the RIGHT half. Without this
+// the halves come out mirrored.
+#define MASTER_RIGHT
+
 // --- Compatibility: renamed lighting keycodes ------------------------------
 // Mainline QMK renamed the RGB lighting keycodes (RGB_* -> UG_*, "underglow"
 // generic lighting that drives whichever lighting feature is enabled). The
