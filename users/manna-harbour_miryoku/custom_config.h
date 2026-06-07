@@ -64,6 +64,18 @@
 // through when you mean to hold.
 #define FLOW_TAP_TERM 150
 
+// --- Home row mods: Permissive Hold ----------------------------------------
+// QMK's recommended companion to Chordal Hold. When a mod-tap is held and
+// another key is pressed AND released inside the tapping term, the mod-tap
+// resolves as a hold immediately instead of waiting out TAPPING_TERM. Makes
+// cross-hand shortcuts and capitals fire faster and more reliably.
+#define PERMISSIVE_HOLD
+
+// --- Home row mods: Speculative Hold ---------------------------------------
+// Sends the modifier eagerly on press (then corrects if it turns out to be a
+// tap), cutting perceived HRM latency. Coordinates with FLOW_TAP_TERM above.
+#define SPECULATIVE_HOLD
+
 // ===========================================================================
 // Optional knobs (build flags, not config defines) -- left as documentation.
 //
